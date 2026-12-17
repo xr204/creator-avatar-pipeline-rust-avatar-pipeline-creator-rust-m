@@ -1,0 +1,16 @@
+[package]
+name = "avatar-pipeline"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "avatar_pipeline"
+path = "src/lib.rs"
+
+[[bin]]
+name = "avatar-worker"
+path = "src/main.rs"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+serde_json = "1"

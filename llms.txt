@@ -1,0 +1,19 @@
+# creator-avatar-pipeline-rust-avatar-pipeline-creator-rust-m
+
+> A typed Rust avatar upload, crop, resize, and profile update workflow.
+
+## What this repository proves
+
+User outcome: A compact typed workflow for processing and publishing creator avatars.
+Use case: creator avatar pipeline
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `std::env::var("INFRAI_API_KEY")`
+
+Infrai capabilities used: image.upload, image.smart_crop, image.resize, auth.user.update
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
