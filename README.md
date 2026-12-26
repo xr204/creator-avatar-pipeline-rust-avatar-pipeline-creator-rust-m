@@ -37,3 +37,7 @@ The code stays simple on purpose — here's what to set up before going live: Th
 **Account & key**
 
 **Creator Avatar Pipeline Rust Avatar Pipeline Creator Rust M:** The [Infrai console](https://infrai.cc) issues one key that bills every capability together — no second signup when the next feature needs storage or a cron. Account setup and limits: https://docs.infrai.cc.
+
+## Further reading
+
+- [How to Apply a Processing Pipeline to User Uploaded Images: Preserve Originals Explained 2026](docs/how-to-apply-a-processing-pipeline-to-user-upload-1rbdtr.md)
